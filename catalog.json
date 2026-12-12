@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "language": "JavaScript",
+  "repository": "WilBGit/javascript-automation",
+  "duplicate_policy": "Reject duplicate ids, slugs, normalized titles, normalized purposes, script paths, and SHA-256 hashes.",
+  "entries": [
+    {
+      "id": "js-20261212-001",
+      "slug": "audit-npm-package-scripts",
+      "title": "Audit npm package scripts",
+      "purpose": "Read a bounded package.json and report script names, lifecycle hooks, shell metacharacter findings, and missing identity fields without printing command values or modifying the file",
+      "script": "scripts/audit-npm-package-scripts.js",
+      "created_at": "2026-12-12",
+      "tags": [
+        "javascript",
+        "node",
+        "npm",
+        "security",
+        "package-management"
+      ],
+      "dedupe_key": "npm-package-script-audit",
+      "sha256": "5a6a9d55225c1d3948b3047eef20796bf90523135bc92347e4c7e2231698b9da"
+    }
+  ]
+}
