@@ -17,6 +17,12 @@ Practical Node.js automation scripts with safe defaults, bounded input, and stru
 node ./scripts/audit-npm-package-scripts.js --file ./package.json
 ```
 
+`balance-test-shards.js` assigns test suites to parallel workers without running them. Give Node.js 18+ a worker count and a JSON array such as `[{"name":"unit","durationMs":120},{"name":"api","durationMs":85}]`.
+
+```bash
+node ./scripts/balance-test-shards.js 2 timings.json
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

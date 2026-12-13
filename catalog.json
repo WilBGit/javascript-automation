@@ -20,6 +20,23 @@
       ],
       "dedupe_key": "npm-package-script-audit",
       "sha256": "5a6a9d55225c1d3948b3047eef20796bf90523135bc92347e4c7e2231698b9da"
+    },
+    {
+      "id": "js-20261213-001",
+      "slug": "balance-test-shards",
+      "title": "Balance test shards by duration",
+      "purpose": "Assign test suites to parallel workers using historical durations to balance estimated runtimes without executing tests",
+      "script": "scripts/balance-test-shards.js",
+      "created_at": "2026-12-13",
+      "tags": [
+        "javascript",
+        "node",
+        "testing",
+        "ci",
+        "sharding"
+      ],
+      "dedupe_key": "duration-test-sharding",
+      "sha256": "47d11d44194ffe6321befc62495576d27b37113257ca26dfa665262c47e3d12b"
     }
   ]
 }
