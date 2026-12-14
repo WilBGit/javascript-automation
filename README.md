@@ -23,6 +23,12 @@ node ./scripts/audit-npm-package-scripts.js --file ./package.json
 node ./scripts/balance-test-shards.js 2 timings.json
 ```
 
+`summarize-lcov-coverage.js` summarizes LCOV line coverage by source file and can fail when the combined coverage is below a supplied threshold. It reads a bounded local file and does not run tests.
+
+```bash
+node ./scripts/summarize-lcov-coverage.js --file=coverage/lcov.info --min-line-percent=80
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

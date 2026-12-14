@@ -37,6 +37,17 @@
       ],
       "dedupe_key": "duration-test-sharding",
       "sha256": "47d11d44194ffe6321befc62495576d27b37113257ca26dfa665262c47e3d12b"
+    },
+    {
+      "id": "js-20261214-001",
+      "slug": "summarize-lcov-line-coverage",
+      "title": "Summarize LCOV line coverage",
+      "purpose": "Aggregate per-source line coverage from LCOV records and optionally fail when combined line coverage is below a supplied threshold without running tests or modifying files",
+      "script": "scripts/summarize-lcov-coverage.js",
+      "created_at": "2026-12-14",
+      "tags": ["javascript", "node", "lcov", "testing", "coverage", "reporting"],
+      "dedupe_key": "lcov-line-coverage-summary",
+      "sha256": "fef6f62aeb872c40810488b396ed519cddddc25f73555d1c91c8256432faed75"
     }
   ]
 }
