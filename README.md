@@ -29,6 +29,12 @@ node ./scripts/balance-test-shards.js 2 timings.json
 node ./scripts/summarize-lcov-coverage.js --file=coverage/lcov.info --min-line-percent=80
 ```
 
+`verify-local-html-sri.js` checks Subresource Integrity hashes for local scripts and stylesheets referenced by an HTML file. It skips external resources and makes no network requests.
+
+```bash
+node ./scripts/verify-local-html-sri.js --file=./public/index.html --root=./public
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
