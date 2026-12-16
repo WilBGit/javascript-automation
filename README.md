@@ -35,6 +35,12 @@ node ./scripts/summarize-lcov-coverage.js --file=coverage/lcov.info --min-line-p
 node ./scripts/verify-local-html-sri.js --file=./public/index.html --root=./public
 ```
 
+`detect-local-module-cycles.js` finds cycles and unresolved dependencies among literal relative JavaScript and TypeScript imports. It makes no network requests and does not resolve package aliases or computed imports.
+
+```bash
+node ./scripts/detect-local-module-cycles.js ./src
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
