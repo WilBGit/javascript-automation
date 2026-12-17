@@ -70,6 +70,17 @@
       "tags": ["javascript", "node", "modules", "dependencies", "static-analysis"],
       "dedupe_key": "local-module-cycle-detection",
       "sha256": "c38c12b889d1ed3c66a99b233e96d3490e9eb19d611c284a71b84639d785d78f"
+    },
+    {
+      "id": "js-20261217-001",
+      "slug": "audit-html-image-alt-text",
+      "title": "Audit HTML image alt attributes",
+      "purpose": "Inspect a bounded local HTML file and report img elements missing an alt attribute with line numbers without evaluating attribute values, fetching resources, or modifying files",
+      "script": "scripts/audit-html-image-alt-text.js",
+      "created_at": "2026-12-17",
+      "tags": ["javascript", "node", "html", "accessibility", "audit"],
+      "dedupe_key": "html-image-alt-attribute-audit",
+      "sha256": "ef95bf8a7cbac09f02b12e548831a5cad175bd6981ce979308235f1024b8ff91"
     }
   ]
 }

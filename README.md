@@ -41,6 +41,12 @@ node ./scripts/verify-local-html-sri.js --file=./public/index.html --root=./publ
 node ./scripts/detect-local-module-cycles.js ./src
 ```
 
+`audit-html-image-alt-text.js` reports local HTML `img` elements without an `alt` attribute and gives line numbers. Empty `alt` values are allowed for decorative images; the check does not assess text quality.
+
+```bash
+node ./scripts/audit-html-image-alt-text.js --file=./public/index.html
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
