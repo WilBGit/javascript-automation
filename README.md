@@ -47,6 +47,12 @@ node ./scripts/detect-local-module-cycles.js ./src
 node ./scripts/audit-html-image-alt-text.js --file=./public/index.html
 ```
 
+`audit-source-map-references.js` checks local JavaScript, TypeScript, and CSS `sourceMappingURL` comments and validates referenced maps as bounded JSON files with required metadata. External and inline maps are not fetched or decoded.
+
+```bash
+node ./scripts/audit-source-map-references.js --root=./public --max-files=1000
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
