@@ -53,6 +53,12 @@ node ./scripts/audit-html-image-alt-text.js --file=./public/index.html
 node ./scripts/audit-source-map-references.js --root=./public --max-files=1000
 ```
 
+`audit-openapi-path-parameters.js` checks an OpenAPI JSON document for path placeholders that are missing, not required, or declared in the wrong parameter location. It makes no network requests.
+
+```bash
+node ./scripts/audit-openapi-path-parameters.js --file=./openapi.json
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

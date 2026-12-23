@@ -92,6 +92,17 @@
       "tags": ["javascript", "node", "source-maps", "developer", "build", "audit"],
       "dedupe_key": "local-source-map-reference-audit",
       "sha256": "1c7c67e5e90547e6ed8dce410a8cddeb97d64525bb6e6a9d638cf9422e044fa1"
+    },
+    {
+      "id": "js-20261223-001",
+      "slug": "audit-openapi-path-parameters",
+      "title": "Audit OpenAPI path parameter consistency",
+      "purpose": "Read a bounded OpenAPI JSON document and report path placeholders that are missing, not required, or declared in the wrong parameter location without fetching or changing files",
+      "script": "scripts/audit-openapi-path-parameters.js",
+      "created_at": "2026-12-23",
+      "tags": ["javascript", "node", "openapi", "api", "validation"],
+      "dedupe_key": "openapi-path-parameter-consistency-audit",
+      "sha256": "14c400f5aae2f044f12b931fac44940f84f6d9132c3b52e842ecdc0f1cf83a5a"
     }
   ]
 }
