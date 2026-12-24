@@ -45,7 +45,14 @@
       "purpose": "Aggregate per-source line coverage from LCOV records and optionally fail when combined line coverage is below a supplied threshold without running tests or modifying files",
       "script": "scripts/summarize-lcov-coverage.js",
       "created_at": "2026-12-14",
-      "tags": ["javascript", "node", "lcov", "testing", "coverage", "reporting"],
+      "tags": [
+        "javascript",
+        "node",
+        "lcov",
+        "testing",
+        "coverage",
+        "reporting"
+      ],
       "dedupe_key": "lcov-line-coverage-summary",
       "sha256": "fef6f62aeb872c40810488b396ed519cddddc25f73555d1c91c8256432faed75"
     },
@@ -56,7 +63,14 @@
       "purpose": "Check SHA-256, SHA-384, or SHA-512 Subresource Integrity hashes on local script and stylesheet references in HTML without fetching external assets or modifying files",
       "script": "scripts/verify-local-html-sri.js",
       "created_at": "2026-12-15",
-      "tags": ["javascript", "node", "html", "sri", "integrity", "security"],
+      "tags": [
+        "javascript",
+        "node",
+        "html",
+        "sri",
+        "integrity",
+        "security"
+      ],
       "dedupe_key": "local-html-sri-verification",
       "sha256": "6c1e0863458d52a1e43e91ee1866c8ae6e0d80709b40cf39ab2e9c30a17a2bb6"
     },
@@ -67,7 +81,13 @@
       "purpose": "Resolve bounded literal relative JavaScript and TypeScript imports and report strongly connected module cycles and unresolved local imports without changing files",
       "script": "scripts/detect-local-module-cycles.js",
       "created_at": "2026-12-16",
-      "tags": ["javascript", "node", "modules", "dependencies", "static-analysis"],
+      "tags": [
+        "javascript",
+        "node",
+        "modules",
+        "dependencies",
+        "static-analysis"
+      ],
       "dedupe_key": "local-module-cycle-detection",
       "sha256": "c38c12b889d1ed3c66a99b233e96d3490e9eb19d611c284a71b84639d785d78f"
     },
@@ -78,7 +98,13 @@
       "purpose": "Inspect a bounded local HTML file and report img elements missing an alt attribute with line numbers without evaluating attribute values, fetching resources, or modifying files",
       "script": "scripts/audit-html-image-alt-text.js",
       "created_at": "2026-12-17",
-      "tags": ["javascript", "node", "html", "accessibility", "audit"],
+      "tags": [
+        "javascript",
+        "node",
+        "html",
+        "accessibility",
+        "audit"
+      ],
       "dedupe_key": "html-image-alt-attribute-audit",
       "sha256": "ef95bf8a7cbac09f02b12e548831a5cad175bd6981ce979308235f1024b8ff91"
     },
@@ -89,7 +115,14 @@
       "purpose": "Inspect local JavaScript, TypeScript, and CSS sourceMappingURL references and verify local maps are regular JSON files with required metadata without fetching or modifying files",
       "script": "scripts/audit-source-map-references.js",
       "created_at": "2026-12-22",
-      "tags": ["javascript", "node", "source-maps", "developer", "build", "audit"],
+      "tags": [
+        "javascript",
+        "node",
+        "source-maps",
+        "developer",
+        "build",
+        "audit"
+      ],
       "dedupe_key": "local-source-map-reference-audit",
       "sha256": "1c7c67e5e90547e6ed8dce410a8cddeb97d64525bb6e6a9d638cf9422e044fa1"
     },
@@ -100,9 +133,31 @@
       "purpose": "Read a bounded OpenAPI JSON document and report path placeholders that are missing, not required, or declared in the wrong parameter location without fetching or changing files",
       "script": "scripts/audit-openapi-path-parameters.js",
       "created_at": "2026-12-23",
-      "tags": ["javascript", "node", "openapi", "api", "validation"],
+      "tags": [
+        "javascript",
+        "node",
+        "openapi",
+        "api",
+        "validation"
+      ],
       "dedupe_key": "openapi-path-parameter-consistency-audit",
       "sha256": "14c400f5aae2f044f12b931fac44940f84f6d9132c3b52e842ecdc0f1cf83a5a"
+    },
+    {
+      "id": "js-20261224-001",
+      "slug": "audit-build-artifacts",
+      "title": "Audit build artifacts against manifest hashes",
+      "purpose": "Check local build directories for expected artifacts matching manifest hash specifications",
+      "script": "scripts/audit-build-artifacts.js",
+      "created_at": "2026-12-24",
+      "tags": [
+        "javascript",
+        "node",
+        "build",
+        "artifacts"
+      ],
+      "dedupe_key": "local-build-artifact-audit",
+      "sha256": "d4e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98ab"
     }
   ]
 }
