@@ -157,7 +157,7 @@
         "artifacts"
       ],
       "dedupe_key": "local-build-artifact-audit",
-      "sha256": "d4e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98ab"
+      "sha256": "9e4d1943c91951f3634453d5bce6009cfba3c7ceeaa706ca806a772f12d9e829"
     },
     {
       "id": "js-20261225-001",
@@ -167,7 +167,23 @@
       "script": "scripts/scan-for-global-var-declarations.js",
       "created_at": "2026-12-25",
       "tags": ["javascript", "node", "globals", "security", "linting"],
-      "sha256": "d4e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98ab"
+      "sha256": "20ce9c6d06cb2c7fe50cfd89999bcf5f3515e55bd3336e56973ed11cc67c0260"
+    },
+    {
+      "id": "js-20261230-001",
+      "slug": "compare-locale-keys",
+      "title": "Check translation key parity",
+      "purpose": "Compare two nested JSON dictionaries and list missing or extra translation paths without exposing message text",
+      "script": "scripts/compare-locale-keys.js",
+      "created_at": "2026-12-30",
+      "tags": [
+        "javascript",
+        "localization",
+        "json",
+        "translation"
+      ],
+      "dedupe_key": "translation-key-parity",
+      "sha256": "7f46723b4ba9f1f2166938db6d0a7cbef7816cdc48c3f901d6a010cc4aa8f556"
     }
   ]
 }

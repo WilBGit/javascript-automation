@@ -59,6 +59,12 @@ node ./scripts/audit-source-map-references.js --root=./public --max-files=1000
 node ./scripts/audit-openapi-path-parameters.js --file=./openapi.json
 ```
 
+`compare-locale-keys.js`: Compare two nested JSON dictionaries and list missing or extra translation paths without exposing message text. Node.js 18 or later compares UTF-8 JSON objects with string leaves. Paths use JSON Pointer escaping. Duplicate object keys follow JSON.parse semantics. Exit codes: 0 for parity, 1 for missing or extra keys and 2 for invalid input. Limit each file to 2 MiB and 20,000 keys.
+
+```bash
+node ./scripts/compare-locale-keys.js en.json fr.json
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
